@@ -1,0 +1,24 @@
+官网
+https://xiaozhi.me/
+控制台
+https://xiaozhi.me/console/agents/1870673/devices
+小智 AI 自定义
+https://xiaozhi.me/console/agents/1870673/devices
+小智 GitHub 基于MCP的聊天机器人
+https://github.com/78/xiaozhi-esp32
+小智 AI 聊天机器人百科全书
+https://my.feishu.cn/wiki/F5krwD16viZoF0kKkvDcrZNYnhb
+小智AI终端DIY面包板WIFI-LCD彩屏接线教程
+https://my.feishu.cn/wiki/Zq62wST38iuNxZkwg9JcjkSSnSd
+小智AI聊天机器人面包板DIY硬件清单与接线教程
+https://my.feishu.cn/wiki/EH6wwrgvNiU7aykr7HgclP09nCh
+小智 AI 聊天机器人文档中心 | 小智AI.Dev
+https://xiaozhi.dev/docs/
+小智最新v2.2.6
+https://github.com/78/xiaozhi-esp32/releases/tag/v2.2.6
+
+
+
+
+
+
